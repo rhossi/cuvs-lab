@@ -1,0 +1,23 @@
+[project]
+name = "cuvs-benchmark"
+version = "0.1.0"
+description = "Semantic search benchmark on DGX Spark: CPU vs cuVS (GPU) using Milvus"
+requires-python = ">=3.10"
+dependencies = [
+    "pymilvus>=2.5.0",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "jupyterlab>=4.0",
+    "ipykernel>=6.29",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "cupy-cuda12x>=13.0",
+    "cuvs-cu12>=25.2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
